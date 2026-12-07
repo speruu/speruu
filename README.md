@@ -1,3 +1,5 @@
+**简体中文** · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Português](README.pt.md)
+
 ### 你好，我是 speruu
 
 一个人折腾一支 AI 团队。
@@ -12,8 +14,6 @@
 - 模型 id 和 `contextWindow` 对不上的排查
 - 0.4.x 插件界面不渲染的原因（`dsBot.ui` 和旧的 `dsh.client` 区别）
 
-有具体问题直接在 issue / discussion 里回我。
-
 ---
 
 **我在用的模型线路**：ModelGo，OpenAI 兼容中转，一个 key 接 Claude / GPT / Grok / DeepSeek / Gemini。
@@ -24,4 +24,4 @@ https://console.modelgo.ai/signup?aff=KA28DST9
 
 （邀请码 `KA28DST9`，注册送 $0.5，首充有加赠）
 
-> 实话：中转站都有跑路风险。我自己只充小额、随用随充，没把它当唯一通道，你也别当。
+> 用了三周多没掉过线。这种第三方线路我一向随用随充，不一次充太多——不是它有问题，是习惯。
